@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Гостям · Дача Абай</title>
+<meta name="description" content="Дача Абай: бассейн с подогревом, баня, закрытый двор. До 8 гостей, 800 000 сум в сутки.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="sub" data-page="guide">
+<div class="bg" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<header id="top"><a class="logo" href="index.html"><span data-i18n="logo">Дача Абай</span></a><nav id="menu"><a href="index.html"><span data-i18n="nv_index">Главная</span></a><a href="about.html"><span data-i18n="nv_about">О даче</span></a><a href="gallery.html"><span data-i18n="nv_gallery">Фото</span></a><a href="booking.html"><span data-i18n="nv_booking">Цены</span></a><a href="guide.html" class=on aria-current=page><span data-i18n="nv_guide">Гостям</span></a><a href="rules.html"><span data-i18n="nv_rules">Правила</span></a><a href="contacts.html"><span data-i18n="nv_contacts">Контакты</span></a></nav><button id="lang" type="button">UZ</button><button id="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i></button></header>
+<main>
+<section id="day"><div class="head rv"><p class="eyebrow" data-i18n="dye">Пример</p><h2 data-i18n="dyh">Один день на даче</h2></div><ol class="steps"><li class="rv"><i class="time">14:00</i><div><h3 data-i18n="d0">Заезд</h3><p data-i18n="d0d">Разложите вещи и включите кондиционер или чайник.</p></div></li><li class="rv"><i class="time">15:00</i><div><h3 data-i18n="d1">Бассейн</h3><p data-i18n="d1d">Первое купание, пока солнце высоко.</p></div></li><li class="rv"><i class="time">18:00</i><div><h3 data-i18n="d2">Мангал</h3><p data-i18n="d2d">Разожгите угли и накройте на стол.</p></div></li><li class="rv"><i class="time">21:00</i><div><h3 data-i18n="d3">Баня</h3><p data-i18n="d3d">Прогрейтесь после ужина, но не сразу после еды.</p></div></li><li class="rv"><i class="time">09:00</i><div><h3 data-i18n="d4">Завтрак во дворе</h3><p data-i18n="d4d">Свежие лепёшки, чай и тишина.</p></div></li><li class="rv"><i class="time">12:00</i><div><h3 data-i18n="d5">Выезд</h3><p data-i18n="d5d">Проверьте, не забыли ли зарядки и купальные вещи.</p></div></li></ol></section><section id="bbq"><div class="head rv"><p class="eyebrow" data-i18n="bqe">Калькулятор</p><h2 data-i18n="bqh">Сколько брать на шашлык</h2></div><div class="glass rv calc"><label><span data-i18n="q_g">Сколько человек</span>: <b id="bbqN">6</b><input type="range" id="bbqR" min="1" max="8" value="6"></label><div class="stats"><div><b data-per="0.4">2,4</b><small data-i18n="q1">мясо, кг</small></div><div><b data-per="1.5">9</b><small data-i18n="q2">вода и напитки, л</small></div><div><b data-per="0.5">3</b><small data-i18n="q3">лепёшки, шт</small></div></div><small data-i18n="q_n">Это примерный расчёт. Берите больше, если отдыхаете весь день.</small></div></section><section id="pack"><div class="head rv"><p class="eyebrow" data-i18n="pke">Чек-лист</p><h2 data-i18n="pkh">Ничего не забудьте</h2></div><div class="glass rv calc"><label class="chk"><input type="checkbox" class="todo" data-id="0"><span data-i18n="p0">Купальные вещи</span></label><label class="chk"><input type="checkbox" class="todo" data-id="1"><span data-i18n="p1">Полотенца</span></label><label class="chk"><input type="checkbox" class="todo" data-id="2"><span data-i18n="p2">Сменная обувь</span></label><label class="chk"><input type="checkbox" class="todo" data-id="3"><span data-i18n="p3">Солнцезащитный крем</span></label><label class="chk"><input type="checkbox" class="todo" data-id="4"><span data-i18n="p4">Мясо и овощи</span></label><label class="chk"><input type="checkbox" class="todo" data-id="5"><span data-i18n="p5">Вода и напитки</span></label><label class="chk"><input type="checkbox" class="todo" data-id="6"><span data-i18n="p6">Зарядки для телефонов</span></label><label class="chk"><input type="checkbox" class="todo" data-id="7"><span data-i18n="p7">Личные лекарства</span></label></div></section>
+</main>
+<footer><span data-i18n="foot">© 2026 Дача Абай</span></footer>
+<a class="float btn" href="booking.html"><span data-i18n="fb">Забронировать · 800 000 сум</span></a>
+<div class="viewer" id="viewer" hidden><img alt=""></div>
+<script src="lang.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
